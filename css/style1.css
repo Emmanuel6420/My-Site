@@ -333,17 +333,125 @@ nav ul li a:hover {
     background: #ccc;
 }
 
-/*MOBILE*/
-@media(max-width:768px) {
-    .portfolio h2 {
-        font-size: 30px;
+
+/* CALL TO ACTION*/
+.cta {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../assets/img/BG3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.cta h2 {
+    font-size: 2rem;
+    color: #1E90FF;
+    margin-bottom: 20px;
+}
+
+.cta p {
+    color: #dddddd;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.cta-btn {
+    background: #1E90FF;
+    color: white;
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 3s;
+}
+
+.cta-btn:hover {
+    background: #053B73;
+    transform: translateY(-3px);
+}
+
+.whatsapp {
+    background: #053B73;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+    background: #021221;
+    padding-top: 60px;
+    color: white;
+}
+
+.footer-conntainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px 50px;
+}
+
+.footer-box h3 {
+    color: #38BDF8;
+    margin-bottom: 15px;
+}
+
+.footer-box p,
+.footer-box li,
+.footer-box a {
+    color: #E2E8F0;
+    text-decoration: none;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box a:hover {
+    color: #38BDF8;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #1E3A8A;
+    color: #aaa;
+}
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+@media (max-width:768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
     }
 
-    .portfolio h3 {
-        font-size: 22px;
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
     }
 
-    .portfolio-box img {
-        height: 220px;
+    .portfolio-grid {
+        width: 100%;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
     }
 }
